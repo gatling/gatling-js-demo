@@ -10,7 +10,7 @@
   "devDependencies": {
     "@gatling.io/cli": "3.17.0",
     "prettier": "3.10.3",
-    "rimraf": "6.1.5",
+    "rimraf": "6.1.6",
     "typescript": "7.0.2"
   },
   "scripts": {
